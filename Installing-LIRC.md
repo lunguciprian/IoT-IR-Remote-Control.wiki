@@ -10,7 +10,7 @@ sudo apt-get install lirc liblircclient-dev
 
 You will then have the option to install the new packages; click Y to continue with the installation. Once the installation completes, you might get some warning messages saying No valid /etc/lirc/lircd.conf has been found or something similar; however, you can ignore these messages for now.
 
-The next step is to set up the **hardware.conf** file.
+The next step is to set up the **/etc/hardware.conf** file.
 
 ```
 sudo mcedit /etc/lirc/hardware.conf
