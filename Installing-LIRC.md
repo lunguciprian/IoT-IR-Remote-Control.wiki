@@ -10,7 +10,7 @@ sudo apt-get install lirc liblircclient-dev
 
 You will then have the option to install the new packages; click Y to continue with the installation. Once the installation completes, you might get some warning messages saying No valid /etc/lirc/lircd.conf has been found or something similar; however, you can ignore these messages for now.
 
-The next step is to set up the hardware config file.
+The next step is to set up the **hardware.conf** file.
 
 ```
 sudo mcedit /etc/lirc/hardware.conf
@@ -43,7 +43,7 @@ LIRCD_CONF=""
 LIRCMD_CONF=""
 ```
 
-If you are running a standard version of Raspbian and you want LIRC to start automatically on boot, enter the following command:
+If you are running a standard version of Raspbian and you want LIRC to start automatically on boot, enter the following command to edit **/etc/modules**
 
 ```
 sudo mcedit /etc/modules
@@ -58,11 +58,11 @@ lirc_rpi gpio_in_pin=18, gpio_in_pin=10
 
 Pin 18 will be used to take the output from the IR sensor, pin 10 will be used to send IR pulse and pin 4 used by temperature   sensor.
 
-Edit your /boot/config.txt file and add:
+Edit your **/boot/config.txt** file and add:
 
 ```
 dtoverlay=lirc-rpi,gpio_in_pin=18,gpio_out_pin=10,debug=on
 dtoverlay=w1-gpio,gpiopin=4
 ```
 
-reboot your device
+**reboot your device**
