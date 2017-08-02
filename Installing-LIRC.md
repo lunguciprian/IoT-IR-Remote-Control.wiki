@@ -1,6 +1,4 @@
-## SETUP
-
-### [Installing LIRC](http://www.raspberry-pi-geek.com/Archive/2014/03/Controlling-your-Pi-with-an-infrared-remote/(offset)/2)
+## [SETUP](http://www.raspberry-pi-geek.com/Archive/2014/03/Controlling-your-Pi-with-an-infrared-remote/(offset)/2)
 
 LIRC (Linux Infrared Remote Control) is a software package for Linux, which, according to the developers *…allows you to decode and send infra-red signals of many (but not all) commonly used remote controls.*
 
