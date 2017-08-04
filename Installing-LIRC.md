@@ -53,7 +53,7 @@ This command will load the modules file (which lists the kernel modules to load 
 
 ```
 lirc_dev
-lirc_rpi gpio_in_pin=18, gpio_in_pin=10
+lirc_rpi gpio_in_pin=2, gpio_in_pin=3
 ```
 
 Pin 18 will be used to take the output from the IR sensor, pin 10 will be used to send IR pulse and pin 4 used by temperature   sensor.
@@ -61,7 +61,7 @@ Pin 18 will be used to take the output from the IR sensor, pin 10 will be used t
 Edit your **/boot/config.txt** file and add:
 
 ```
-dtoverlay=lirc-rpi,gpio_in_pin=18,gpio_out_pin=10,debug=on
+dtoverlay=lirc-rpi,gpio_in_pin=2,gpio_out_pin=3,debug=on
 dtoverlay=w1-gpio,gpiopin=4
 ```
 
